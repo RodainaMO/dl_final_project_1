@@ -47,6 +47,26 @@ Main findings:
 
 Run the notebooks in numeric order. Notebook 01 must run first because it creates `splits.json` and `custom_stats.json`, which every other notebook uses.
 
+## Figures
+
+Generated figures live in [`figs/`](figs/) and are the same ones used in the technical report.
+
+![Pipeline](figs/diagram_pipeline.jpg)
+
+![Test results](figs/test_summary.png)
+
+| Figure | File |
+|---|---|
+| Class distribution / sample images / augmentation preview | `figs/class_distribution.png`, `figs/samples.png`, `figs/augmentation.png` |
+| Training and validation curves (19 runs) | `figs/curves_<run name>.png` |
+| Augmentation, fine-tuning and all-run comparisons | `figs/cmp_augmentation.png`, `figs/cmp_finetuning.png`, `figs/cmp_all_runs.png` |
+| Confusion matrices (custom, vgg, resnet, googlenet, ensemble, qwen_vl) | `figs/cm_<model>.png` |
+| Correct / wrong test examples | `figs/correct_<model>.png`, `figs/wrong_<model>.png` |
+| Ensemble F1 vs training images | `figs/f1_vs_count.png` |
+| Architecture diagrams | `figs/diagram_custom_cnn.jpg`, `figs/diagram_finetuning.jpg`, `figs/diagram_ensemble.jpg` |
+
+![Ensemble confusion matrix](figs/cm_ensemble.png)
+
 ## Dataset
 
 - Petals to the Metal flower images: 104 classes, RGB PNG, 192x192 pixels.
@@ -101,5 +121,4 @@ Open `notebooks/07-inference-on-any-image.ipynb`, point it at any flower image, 
 - Qwen was tested only as the 3B checkpoint, zero-shot, with two prompts.
 
 ## License and acknowledgements
-
  Dataset: Petals to the Metal (Kaggle). Pretrained weights: torchvision ImageNet models and `Qwen/Qwen2.5-VL-3B-Instruct` (Hugging Face), each under its own license.
