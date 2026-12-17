@@ -102,4 +102,4 @@ Open `notebooks/07-inference-on-any-image.ipynb`, point it at any flower image, 
 
 ## License and acknowledgements
 
-Add your license here. Dataset: Petals to the Metal (Kaggle). Pretrained weights: torchvision ImageNet models and `Qwen/Qwen2.5-VL-3B-Instruct` (Hugging Face), each under its own license.
+ Dataset: Petals to the Metal (Kaggle). Pretrained weights: torchvision ImageNet models and `Qwen/Qwen2.5-VL-3B-Instruct` (Hugging Face), each under its own license.
